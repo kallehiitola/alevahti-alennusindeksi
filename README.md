@@ -15,7 +15,7 @@ Viimeisin julkaisu on päivältä 7.12.2026 (viikko 50): 22 958 alennettua kulut
 ## Viikkojulkaisut
 
 <!-- julkaisut:start -->
-| Julkaisu | Viikko | Kauppoja, joilla alennuksia | Alennettuja tuotteita | 30 päivän alin hinta mukana | Mediaanialennus | Havaittuja hinnanlaskuja, 7 päivää |
+| Julkaisu | Viikko | Kauppoja | Alennettuja tuotteita | 30 pv alin hinta | Mediaanialennus | Hinnanlaskuja 7 pv |
 |---|---|---:|---:|---:|---:|---:|
 | [7.12.2026](https://alevahti.com/alennusindeksi/2026-12-07) | 2026-W50 | 75 | 22 958 | 32,3 % | 31,5 % | 1 185 |
 | [30.11.2026](https://alevahti.com/alennusindeksi/2026-11-30) | 2026-W49 | 75 | 41 632 | 35,2 % | 30,0 % | 1 159 |
@@ -25,7 +25,7 @@ Viimeisin julkaisu on päivältä 7.12.2026 (viikko 50): 22 958 alennettua kulut
 | [2.11.2026](https://alevahti.com/alennusindeksi/2026-11-02) | 2026-W45 | 7 | 6 417 | 39,6 % | 28,1 % | 112 |
 <!-- julkaisut:end -->
 
-Luvut ovat kuluttajatuotteiden yhteensä-riviltä. Kunkin viikon kauppakohtainen taulukko on linkin takana ja tiedostoissa.
+Luvut ovat kuluttajatuotteiden yhteensä-riviltä. Kauppoja: kaupat, joilla oli alennettuja tuotteita. 30 pv alin hinta: osuus alennetuista tuotteista, joiden tiedoissa oli kaupan ilmoittama 30 päivän alin hinta. Hinnanlaskuja 7 pv: tuotteet, joiden hinnan Alevahti itse näki laskevan julkaisua edeltäneiden 7 päivän aikana. Kunkin viikon kauppakohtainen taulukko on linkin takana ja tiedostoissa.
 
 ## Tiedostot
 
@@ -107,7 +107,7 @@ The latest edition is of 2026-12-07 (2026-W50): 22,958 discounted consumer produ
 ### Weekly editions
 
 <!-- editions:start -->
-| Edition | Week | Shops with discounts | Discounted products | With declared 30-day low | Median discount | Observed price drops, 7 days |
+| Edition | Week | Shops | Discounted products | With 30-day low | Median discount | Price drops, 7 days |
 |---|---|---:|---:|---:|---:|---:|
 | [2026-12-07](https://alevahti.com/alennusindeksi/2026-12-07) | 2026-W50 | 75 | 22,958 | 32.3% | 31.5% | 1,185 |
 | [2026-11-30](https://alevahti.com/alennusindeksi/2026-11-30) | 2026-W49 | 75 | 41,632 | 35.2% | 30.0% | 1,159 |
@@ -117,7 +117,7 @@ The latest edition is of 2026-12-07 (2026-W50): 22,958 discounted consumer produ
 | [2026-11-02](https://alevahti.com/alennusindeksi/2026-11-02) | 2026-W45 | 7 | 6,417 | 39.6% | 28.1% | 112 |
 <!-- editions:end -->
 
-The figures come from the total row of consumer products. The per-shop table of each week is behind its link and in the files.
+The figures come from the total row of consumer products. Shops: shops that had discounted products. With 30-day low: share of discounted products whose data included the 30-day low declared by the shop. Price drops, 7 days: products whose price Alevahti itself saw fall in the 7 days before the edition. The per-shop table of each week is behind its link and in the files.
 
 ### Files
 

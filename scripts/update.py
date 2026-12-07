@@ -160,9 +160,9 @@ def rebuild():
                  f"({english(last['with_low_pct'], 1)}%) the shop's data included the declared lowest price of the "
                  f"previous 30 days. The median discount was {english(last['median'], 1)}%, and Alevahti observed "
                  f"{english(last['drops7'])} price drops in the 7 days before the edition.")
-    fi_table = ["| Julkaisu | Viikko | Kauppoja, joilla alennuksia | Alennettuja tuotteita | 30 päivän alin hinta mukana | Mediaanialennus | Havaittuja hinnanlaskuja, 7 päivää |",
+    fi_table = ["| Julkaisu | Viikko | Kauppoja | Alennettuja tuotteita | 30 pv alin hinta | Mediaanialennus | Hinnanlaskuja 7 pv |",
                 "|---|---|---:|---:|---:|---:|---:|"]
-    en_table = ["| Edition | Week | Shops with discounts | Discounted products | With declared 30-day low | Median discount | Observed price drops, 7 days |",
+    en_table = ["| Edition | Week | Shops | Discounted products | With 30-day low | Median discount | Price drops, 7 days |",
                 "|---|---|---:|---:|---:|---:|---:|"]
     for e in reversed(editions):
         fi_table.append(f"| [{day_fi(e['day'])}]({INDEX}/{e['day']}) | {e['week']} | {e['shops']} | {finnish(e['discounted'])} | "
