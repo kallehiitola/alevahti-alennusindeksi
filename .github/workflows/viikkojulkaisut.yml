@@ -1,0 +1,50 @@
+# Brings each new weekly edition from alevahti.com into this repository and publishes it as a new version of the
+# Zenodo record. Alevahti stores an edition at the first full price update of the week, normally early on Monday
+# (Finnish time). The job runs twice a day so that a late edition still arrives on its own day; on other runs nothing changes.
+name: Viikkojulkaisut
+
+on:
+  schedule:
+    - cron: '23 3 * * *'
+    - cron: '23 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: viikkojulkaisut
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch new editions and rebuild the tables
+        id: sync
+        run: python3 scripts/update.py
+      - name: Commit the new edition
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add -A
+            git commit -m "Alennusindeksi ${{ steps.sync.outputs.latest }}"
+            git push
+          fi
+      - name: Publish the new edition as a Zenodo version
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: |
+          if [ -z "$ZENODO_TOKEN" ] || [ ! -f zenodo.json ]; then echo "Zenodo is not set up; skipped"; exit 0; fi
+          python3 scripts/zenodo.py new-version
+          if [ -n "$(git status --porcelain zenodo.json)" ]; then
+            git add zenodo.json
+            git commit -m "Zenodo version for Alennusindeksi ${{ steps.sync.outputs.latest }}"
+            git push
+          fi

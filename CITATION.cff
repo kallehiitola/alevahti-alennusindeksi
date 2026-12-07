@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Jos käytät aineistoa, viittaa siihen näin. If you use this dataset, please cite it as below."
+type: dataset
+title: "Alevahti Alennusindeksi: viikoittaiset alennustilastot suomalaisista verkkokaupoista"
+abstract: "Weekly per-shop statistics on discounted products in online shops that sell to Finland: number of discounted products, share for which the shop states the lowest price of the previous 30 days, median discount, and the number of products whose price Alevahti itself observed falling."
+authors:
+  - name: "Alevahti (Ludoitte Oy)"
+    website: "https://alevahti.com"
+    city: "Helsinki"
+    country: "FI"
+doi: "10.5281/zenodo.24935123"
+url: "https://alevahti.com/alennusindeksi"
+repository-code: "https://github.com/kallehiitola/alevahti-alennusindeksi"
+license: "CC-BY-4.0"
+keywords:
+  - Finland
+  - e-commerce
+  - discounts
+  - price monitoring
+  - consumer protection
+  - Omnibus Directive
