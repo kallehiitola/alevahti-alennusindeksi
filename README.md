@@ -5,7 +5,7 @@
 Alennusindeksi kertoo kerran viikossa kolme asiaa Suomeen myyvistä verkkokaupoista: kuinka paljon alennettuja tuotteita kaupoissa on, kuinka suuresta osasta kauppa ilmoittaa lain vaatiman 30 päivän alimman hinnan ja kuinka monen tuotteen hinnan Alevahti on itse nähnyt laskevan. Luvut ovat kaupoittain. Aineiston julkaisee [Alevahti](https://alevahti.com), Ludoitte Oy:n ilmainen hintavahti ja tarjousvertailu. Aineisto on avointa dataa lisenssillä CC BY 4.0.
 
 <!-- viimeisin:start -->
-Viimeisin julkaisu on päivältä 7.12.2026 (viikko 50): 22 958 alennettua kuluttajatuotetta 75 kaupasta. Niistä 7 412 (32,3 %) tiedoissa oli kaupan ilmoittama 30 päivän alin hinta. Mediaanialennus oli 31,5 %, ja Alevahti havaitsi 1 185 hinnanlaskua julkaisua edeltäneiden 7 päivän aikana.
+Viimeisin julkaisu on päivältä 14.12.2026 (viikko 51): 22 801 alennettua kuluttajatuotetta 77 kaupasta. Niistä 7 469 (32,8 %) tiedoissa oli kaupan ilmoittama 30 päivän alin hinta. Mediaanialennus oli 33,0 %, ja Alevahti havaitsi 728 hinnanlaskua julkaisua edeltäneiden 7 päivän aikana.
 <!-- viimeisin:end -->
 
 - Tuoreimmat luvut ja laskentatapa: https://alevahti.com/alennusindeksi
@@ -17,6 +17,7 @@ Viimeisin julkaisu on päivältä 7.12.2026 (viikko 50): 22 958 alennettua kulut
 <!-- julkaisut:start -->
 | Julkaisu | Viikko | Kauppoja | Alennettuja tuotteita | 30 pv alin hinta | Mediaanialennus | Hinnanlaskuja 7 pv |
 |---|---|---:|---:|---:|---:|---:|
+| [14.12.2026](https://alevahti.com/alennusindeksi/2026-12-14) | 2026-W51 | 77 | 22 801 | 32,8 % | 33,0 % | 728 |
 | [7.12.2026](https://alevahti.com/alennusindeksi/2026-12-07) | 2026-W50 | 75 | 22 958 | 32,3 % | 31,5 % | 1 185 |
 | [30.11.2026](https://alevahti.com/alennusindeksi/2026-11-30) | 2026-W49 | 75 | 41 632 | 35,2 % | 30,0 % | 1 159 |
 | [23.11.2026](https://alevahti.com/alennusindeksi/2026-11-23) | 2026-W48 | 7 | 30 078 | 46,7 % | 27,9 % | 612 |
@@ -97,7 +98,7 @@ Julkaisija: Ludoitte Oy (Y-tunnus 3242565-2), Helsinki. Alevahti.com ei ole sama
 Once a week the Alennusindeksi ("discount index") records three things about online shops that sell to Finland: how many discounted products the shops have, for how many of them the shop states the lowest price of the previous 30 days that the law requires, and for how many products Alevahti itself has seen the price fall. The figures are per shop. The dataset is published by [Alevahti](https://alevahti.com), a free Finnish price watch and deal comparison service run by Ludoitte Oy, as open data under CC BY 4.0.
 
 <!-- latest:start -->
-The latest edition is of 2026-12-07 (2026-W50): 22,958 discounted consumer products from 75 shops. For 7,412 of them (32.3%) the shop's data included the declared lowest price of the previous 30 days. The median discount was 31.5%, and Alevahti observed 1,185 price drops in the 7 days before the edition.
+The latest edition is of 2026-12-14 (2026-W51): 22,801 discounted consumer products from 77 shops. For 7,469 of them (32.8%) the shop's data included the declared lowest price of the previous 30 days. The median discount was 33.0%, and Alevahti observed 728 price drops in the 7 days before the edition.
 <!-- latest:end -->
 
 - Current figures and method (in Finnish): https://alevahti.com/alennusindeksi
@@ -109,6 +110,7 @@ The latest edition is of 2026-12-07 (2026-W50): 22,958 discounted consumer produ
 <!-- editions:start -->
 | Edition | Week | Shops | Discounted products | With 30-day low | Median discount | Price drops, 7 days |
 |---|---|---:|---:|---:|---:|---:|
+| [2026-12-14](https://alevahti.com/alennusindeksi/2026-12-14) | 2026-W51 | 77 | 22,801 | 32.8% | 33.0% | 728 |
 | [2026-12-07](https://alevahti.com/alennusindeksi/2026-12-07) | 2026-W50 | 75 | 22,958 | 32.3% | 31.5% | 1,185 |
 | [2026-11-30](https://alevahti.com/alennusindeksi/2026-11-30) | 2026-W49 | 75 | 41,632 | 35.2% | 30.0% | 1,159 |
 | [2026-11-23](https://alevahti.com/alennusindeksi/2026-11-23) | 2026-W48 | 7 | 30,078 | 46.7% | 27.9% | 612 |

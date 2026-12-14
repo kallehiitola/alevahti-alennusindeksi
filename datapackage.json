@@ -4,7 +4,7 @@
   "description": "Weekly per-shop statistics on discounted products in online shops that sell to Finland: number of discounted products, share for which the shop states the lowest price of the previous 30 days (Finnish Consumer Protection Act, chapter 2, section 11), median discount, and the number of products whose price Alevahti itself observed falling. A missing 30-day low in the data does not mean that the shop breaks the law.",
   "homepage": "https://alevahti.com/alennusindeksi",
   "id": "https://doi.org/10.5281/zenodo.24935123",
-  "version": "2026-W50",
+  "version": "2026-W51",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -40,7 +40,7 @@
   ],
   "temporal": {
     "start": "2026-11-02",
-    "end": "2026-12-07"
+    "end": "2026-12-14"
   },
   "resources": [
     {
@@ -203,6 +203,17 @@
         "delimiter": ";"
       },
       "title": "Alennusindeksi 2026-12-07, as published at https://alevahti.com/alennusindeksi/2026-12-07"
+    },
+    {
+      "name": "viikko-2026-12-14",
+      "path": "data/viikot/2026-12-14.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8-sig",
+      "dialect": {
+        "delimiter": ";"
+      },
+      "title": "Alennusindeksi 2026-12-14, as published at https://alevahti.com/alennusindeksi/2026-12-14"
     }
   ]
 }
